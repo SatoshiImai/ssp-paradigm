@@ -2,6 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Preprint](https://img.shields.io/badge/Status-Preprint-blue.svg)]()
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20741063.svg)](https://doi.org/10.5281/zenodo.20741063)
 
 This repository hosts the official preprint for **The Survey-Sonar-Pickup (SSP) Paradigm**, an architectural framework that applies established software and data engineering principles to redefine the responsibility boundary between LLMs and the physical data layer.
 
@@ -39,13 +40,14 @@ The author extends sincere gratitude to Kosaku Ono, Yuki Omori and Todd Perry fo
 If you utilize the SSP Paradigm or reference the architectural design in your research, please cite this preprint using the following BibTeX format:
 
 ```bibtex
-@article{imai2026ssp,
+@misc{imai2026ssp,
   title={The Survey-Sonar-Pickup (SSP) Paradigm: Redefining Responsibility Boundaries Between LLMs and Physical Data Layer},
   author={Imai, Satoshi},
-  journal={GitHub Repository Preprint},
   year={2026},
-  url={https://github.com/SatoshiImai/ssp-paradigm},
-  note={Finatext Ltd. Reference Architecture}
+  publisher={Zenodo},
+  doi={10.5281/zenodo.20741063},
+  url={https://doi.org/10.5281/zenodo.20741063},
+  note={Finatext Ltd. Reference Architecture. Preprint}
 }
 ```
 
