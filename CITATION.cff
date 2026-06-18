@@ -15,6 +15,14 @@ authors:
     affiliation: "Finatext Ltd."
 repository-code: "https://github.com/SatoshiImai/ssp-paradigm"
 url: "https://github.com/SatoshiImai/ssp-paradigm"
+doi: 10.5281/zenodo.20741063
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20741063
+    description: "Concept DOI (always resolves to the latest version)"
+  - type: doi
+    value: 10.5281/zenodo.20741064
+    description: "Version DOI for v1"
 license: CC-BY-4.0
 version: "1.0"
 date-released: "2026-06-18"
@@ -33,5 +41,8 @@ preferred-citation:
       given-names: Satoshi
       affiliation: "Finatext Ltd."
   year: 2026
-  url: "https://github.com/SatoshiImai/ssp-paradigm"
-  notes: "Finatext Ltd. Reference Architecture. GitHub Repository Preprint."
+  doi: 10.5281/zenodo.20741063
+  url: "https://doi.org/10.5281/zenodo.20741063"
+  publisher:
+    name: Zenodo
+  notes: "Finatext Ltd. Reference Architecture. Preprint."
