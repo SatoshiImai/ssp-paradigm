@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use the SSP Paradigm or reference its architectural design, please cite this preprint."
+title: "The Survey-Sonar-Pickup (SSP) Paradigm: Redefining Responsibility Boundaries Between LLMs and Physical Data Layer"
+abstract: >-
+  An architectural framework that applies established software and data
+  engineering principles to redefine the responsibility boundary between
+  LLMs and the physical data layer. The SSP paradigm partitions context
+  retrieval into three discrete, sequential responsibilities: Survey
+  (structural parsing), Sonar (semantic presentation), and Pickup
+  (deterministic execution).
+type: software
+authors:
+  - family-names: Imai
+    given-names: Satoshi
+    affiliation: "Finatext Ltd."
+repository-code: "https://github.com/SatoshiImai/ssp-paradigm"
+url: "https://github.com/SatoshiImai/ssp-paradigm"
+license: CC-BY-4.0
+version: "1.0"
+date-released: "2026-06-18"
+keywords:
+  - large language models
+  - ai agents
+  - software architecture
+  - data engineering
+  - multi-agent systems
+  - retrieval-augmented generation
+preferred-citation:
+  type: article
+  title: "The Survey-Sonar-Pickup (SSP) Paradigm: Redefining Responsibility Boundaries Between LLMs and Physical Data Layer"
+  authors:
+    - family-names: Imai
+      given-names: Satoshi
+      affiliation: "Finatext Ltd."
+  year: 2026
+  url: "https://github.com/SatoshiImai/ssp-paradigm"
+  notes: "Finatext Ltd. Reference Architecture. GitHub Repository Preprint."
